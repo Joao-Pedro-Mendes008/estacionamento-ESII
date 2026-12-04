@@ -13,8 +13,8 @@
   </header>
 
   <main class="container">
-    <section aria-labelledby="titulo-ocupacao">
-      <h2 id="titulo-ocupacao">Ocupação do Pátio</h2>
+    <section>
+      <h2>Ocupação do Pátio</h2>
       <div class="resumo-grid">
         <div class="resumo-item">
           <span class="resumo-rotulo">Total</span>
@@ -30,39 +30,36 @@
         </div>
       </div>
 
-      <div class="barra-progresso" aria-hidden="true">
+      <div class="barra-progresso">
         <div id="barra-preenchimento" class="barra-preenchimento normal"></div>
       </div>
       <p id="texto-ocupacao" class="texto-ocupacao">0% ocupado</p>
     </section>
 
-    <section aria-labelledby="titulo-entrada">
-      <h2 id="titulo-entrada">Registrar Entrada</h2>
+    <section>
+      <h2>Registrar Entrada</h2>
       <form id="form-entrada" class="form-entrada" novalidate>
-        <div class="campo-grupo">
-          <label for="input-placa">Placa do veículo</label>
-          <input
-            type="text"
-            id="input-placa"
-            maxlength="8"
-            placeholder="Ex: ABC-1234 ou ABC1D23"
-            autocomplete="off"
-          >
-        </div>
+        <label for="input-placa">Placa do veículo:</label>
+        <input
+          type="text"
+          id="input-placa"
+          maxlength="8"
+          placeholder="Ex: ABC-1234 ou ABC1D23"
+          autocomplete="off"
+        >
         <button type="submit" id="btn-entrada">Registrar Entrada</button>
       </form>
-      <p id="mensagem-feedback" class="mensagem-feedback" role="alert" aria-live="polite"></p>
+      <p id="mensagem-feedback" class="mensagem-feedback"></p>
     </section>
 
-    <section aria-labelledby="titulo-lista">
+    <section>
       <div class="lista-topo">
-        <h2 id="titulo-lista">Veículos Estacionados</h2>
+        <h2>Veículos Estacionados</h2>
         <div class="lista-controles">
           <input
             type="text"
             id="input-busca"
             placeholder="Buscar placa..."
-            aria-label="Buscar placa"
           >
           <button type="button" id="btn-limpar" class="btn-secundario">Limpar Pátio</button>
         </div>
